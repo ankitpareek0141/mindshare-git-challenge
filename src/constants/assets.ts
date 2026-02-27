@@ -13,9 +13,15 @@ export const ASSET_ETH: IAsset = {
     decimals: 18,
 };
 
+<<<<<<< HEAD
 export const ASSET_DAI: IAsset = {
     name: 'DAI',
     symbol: 'DAI',
+=======
+export const ASSET_USDC: IAsset = {
+    name: 'Tether USDC',
+    symbol: 'USDC',
+>>>>>>> new
     decimals: 6,
 };
 
